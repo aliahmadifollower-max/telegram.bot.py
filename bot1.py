@@ -25,7 +25,7 @@ from telegram.ext import (
 
 # ---------------- تنظیمات اصلی ----------------
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
+BOT_TOKEN = 9003136004:AAGBzxTSwGWvomoyTX26ksiv5DQLGzJ02t8
 ADMIN_ID = 8742406019
 TIMEZONE = os.getenv("TIMEZONE", "Asia/Tehran")
 
